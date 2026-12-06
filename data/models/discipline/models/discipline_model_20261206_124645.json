@@ -1,7 +1,7 @@
 {
-  "model_id": "20261115_113910",
-  "trained_at": "2026-11-15T11:39:10.272645",
-  "artifact_path": "data/models/discipline/models/discipline_model_20261115_113910.pkl",
+  "model_id": "20261206_124645",
+  "trained_at": "2026-12-06T12:46:45.887132",
+  "artifact_path": "data/models/discipline/models/discipline_model_20261206_124645.pkl",
   "classes": [
     "Agriculture",
     "Entomology",

@@ -1,10 +1,11 @@
 {
-  "total_positions_scraped": 12,
-  "verified_graduate_assistantships": 2,
+  "total_positions_scraped": 80,
+  "verified_graduate_assistantships": 18,
   "confidence_threshold": 0.5,
   "classification_breakdown": {
-    "Professional": 10,
-    "Graduate": 2
+    "Graduate": 18,
+    "Professional": 61,
+    "Unknown": 1
   },
-  "high_confidence_positions": 2
+  "high_confidence_positions": 18
 }

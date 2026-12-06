@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:45:55.766641",
+  "generated_at": "2026-12-06T12:46:46.231245",
   "trained": true,
   "promoted": false,
   "promotion_reason": "validation_not_improved",
@@ -30,9 +30,9 @@
     }
   },
   "candidate_model": {
-    "model_id": "20261129_124555",
-    "trained_at": "2026-11-29T12:45:55.509268",
-    "artifact_path": "data/models/discipline/models/discipline_model_20261129_124555.pkl",
+    "model_id": "20261206_124645",
+    "trained_at": "2026-12-06T12:46:45.887132",
+    "artifact_path": "data/models/discipline/models/discipline_model_20261206_124645.pkl",
     "classes": [
       "Agriculture",
       "Entomology",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T12:45:55.535631",
+  "updated_at": "2026-12-06T12:46:45.905542",
   "promoted": {
     "model_id": "20261011_102627",
     "artifact_path": "data/models/discipline/models/discipline_model_20261011_102627.pkl",
@@ -997,6 +997,26 @@
       "reason": "validation_not_improved",
       "model_id": "20261129_124555",
       "artifact_path": "data/models/discipline/models/discipline_model_20261129_124555.pkl",
+      "metrics": {
+        "accuracy": 0.7090909090909091,
+        "macro_f1": 0.6232142857142857,
+        "weighted_f1": 0.6949783549783549,
+        "evaluation_mode": "holdout",
+        "validation_samples": 55,
+        "human_cv": {
+          "n": 114,
+          "folds": 3,
+          "accuracy": 0.6491228070175439,
+          "macro_f1": 0.608737137110075
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-06T12:46:45.905528",
+      "status": "candidate_rejected",
+      "reason": "validation_not_improved",
+      "model_id": "20261206_124645",
+      "artifact_path": "data/models/discipline/models/discipline_model_20261206_124645.pkl",
       "metrics": {
         "accuracy": 0.7090909090909091,
         "macro_f1": 0.6232142857142857,
