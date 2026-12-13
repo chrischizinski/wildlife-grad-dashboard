@@ -1,27 +1,27 @@
 {
   "metadata": {
-    "generated_at": "2026-12-06T12:46:51Z",
-    "last_updated": "2026-12-06T12:46:51Z",
-    "total_positions": 305,
+    "generated_at": "2026-12-13T18:38:51Z",
+    "last_updated": "2026-12-13T18:38:51Z",
+    "total_positions": 307,
     "source": "merged (historical + latest + enhanced)",
     "discipline_mapping": "consolidated to 8 categories",
     "freshness": {
-      "analytics_generated_at": "2026-12-06T12:46:51Z",
-      "latest_capture_at": "2026-12-06T12:44:02.090578+00:00",
+      "analytics_generated_at": "2026-12-13T18:38:51Z",
+      "latest_capture_at": "2026-12-13T18:36:42.464702+00:00",
       "latest_capture_source": "scraped_at",
-      "latest_snapshot_run_at": "2026-12-06T12:46:35",
+      "latest_snapshot_run_at": "2026-12-13T18:38:38",
       "posting_period_start": "2024-08-29",
-      "posting_period_end": "2026-12-01",
-      "row_count": 305
+      "posting_period_end": "2026-12-11",
+      "row_count": 307
     }
   },
   "summary_stats": {
-    "total_positions": 305,
-    "graduate_positions": 305,
-    "positions_with_salary": 249,
-    "positions_with_col_adjusted": 249,
-    "positions_with_location": 288,
-    "positions_with_us_mappable_location": 261
+    "total_positions": 307,
+    "graduate_positions": 307,
+    "positions_with_salary": 251,
+    "positions_with_col_adjusted": 251,
+    "positions_with_location": 290,
+    "positions_with_us_mappable_location": 263
   },
   "top_disciplines": {
     "Environmental Sciences": {
@@ -75,26 +75,26 @@
       }
     },
     "Wildlife": {
-      "total_positions": 101,
-      "grad_positions": 101,
+      "total_positions": 102,
+      "grad_positions": 102,
       "salary_stats_nominal": {
-        "count": 72,
-        "mean": 26597.53,
-        "median": 26142.0,
+        "count": 73,
+        "mean": 26390.18,
+        "median": 26100.0,
         "min": 9900.0,
         "max": 67548.0
       },
       "salary_stats_col_adjusted": {
-        "count": 72,
-        "mean": 28928.66,
-        "median": 29726.67,
+        "count": 73,
+        "mean": 28717.08,
+        "median": 29453.33,
         "min": 11647.06,
         "max": 66666.67
       },
       "salary_stats": {
-        "count": 72,
-        "mean": 26597.53,
-        "median": 26142.0,
+        "count": 73,
+        "mean": 26390.18,
+        "median": 26100.0,
         "min": 9900.0,
         "max": 67548.0
       }
@@ -150,26 +150,26 @@
       }
     },
     "Agriculture": {
-      "total_positions": 9,
-      "grad_positions": 9,
+      "total_positions": 10,
+      "grad_positions": 10,
       "salary_stats_nominal": {
-        "count": 6,
-        "mean": 27166.67,
-        "median": 28000.0,
+        "count": 7,
+        "mean": 28000.0,
+        "median": 30000.0,
         "min": 15000.0,
         "max": 36000.0
       },
       "salary_stats_col_adjusted": {
-        "count": 6,
-        "mean": 29320.09,
-        "median": 31083.6,
+        "count": 7,
+        "mean": 30369.6,
+        "median": 31578.95,
         "min": 13636.36,
         "max": 37894.74
       },
       "salary_stats": {
-        "count": 6,
-        "mean": 27166.67,
-        "median": 28000.0,
+        "count": 7,
+        "mean": 28000.0,
+        "median": 30000.0,
         "min": 15000.0,
         "max": 36000.0
       }
@@ -238,25 +238,25 @@
     "Mississippi": 7,
     "West Virginia": 7,
     "Georgia": 7,
+    "Michigan": 6,
     "Kansas": 6,
     "North Dakota": 6,
     "Ohio": 6,
     "Minnesota": 6,
     "Oklahoma": 5,
-    "Michigan": 5,
     "North Carolina": 5,
     "Missouri": 5,
     "Utah": 5,
+    "Montana": 4,
     "Wisconsin": 4,
     "Idaho": 4,
-    "South Dakota": 4,
-    "Maryland": 4
+    "South Dakota": 4
   },
   "geographic_quality": {
-    "location_present_count": 288,
-    "us_mappable_count": 261,
+    "location_present_count": 290,
+    "us_mappable_count": 263,
     "unmappable_count": 44,
-    "us_mappable_pct": 85.6
+    "us_mappable_pct": 85.7
   },
   "time_series": {
     "1_month": {
@@ -285,7 +285,7 @@
         "2026-09": 37,
         "2026-10": 39,
         "2026-11": 20,
-        "2026-12": 1
+        "2026-12": 3
       },
       "discipline_monthly": {
         "Environmental Sciences": {
@@ -320,6 +320,7 @@
           "2025-02": 1
         },
         "Wildlife": {
+          "2026-12": 1,
           "2026-11": 5,
           "2026-10": 14,
           "2025-10": 1,
@@ -368,6 +369,7 @@
           "2026-01": 2
         },
         "Agriculture": {
+          "2026-12": 1,
           "2026-11": 1,
           "2026-10": 1,
           "2026-08": 1,
@@ -427,7 +429,7 @@
         "2026-09": 37,
         "2026-10": 39,
         "2026-11": 20,
-        "2026-12": 1
+        "2026-12": 3
       },
       "discipline_monthly": {
         "Environmental Sciences": {
@@ -462,6 +464,7 @@
           "2025-02": 1
         },
         "Wildlife": {
+          "2026-12": 1,
           "2026-11": 5,
           "2026-10": 14,
           "2025-10": 1,
@@ -510,6 +513,7 @@
           "2026-01": 2
         },
         "Agriculture": {
+          "2026-12": 1,
           "2026-11": 1,
           "2026-10": 1,
           "2026-08": 1,
@@ -569,7 +573,7 @@
         "2026-09": 37,
         "2026-10": 39,
         "2026-11": 20,
-        "2026-12": 1
+        "2026-12": 3
       },
       "discipline_monthly": {
         "Environmental Sciences": {
@@ -604,6 +608,7 @@
           "2025-02": 1
         },
         "Wildlife": {
+          "2026-12": 1,
           "2026-11": 5,
           "2026-10": 14,
           "2025-10": 1,
@@ -652,6 +657,7 @@
           "2026-01": 2
         },
         "Agriculture": {
+          "2026-12": 1,
           "2026-11": 1,
           "2026-10": 1,
           "2026-08": 1,
@@ -711,7 +717,7 @@
         "2026-09": 37,
         "2026-10": 39,
         "2026-11": 20,
-        "2026-12": 1
+        "2026-12": 3
       },
       "discipline_monthly": {
         "Environmental Sciences": {
@@ -746,6 +752,7 @@
           "2025-02": 1
         },
         "Wildlife": {
+          "2026-12": 1,
           "2026-11": 5,
           "2026-10": 14,
           "2025-10": 1,
@@ -794,6 +801,7 @@
           "2026-01": 2
         },
         "Agriculture": {
+          "2026-12": 1,
           "2026-11": 1,
           "2026-10": 1,
           "2026-08": 1,
@@ -858,7 +866,7 @@
       "2026-06-28": 9,
       "2026-07-05": 8,
       "2026-07-12": 11,
-      "2026-12-06": 18
+      "2026-12-13": 10
     },
     "daily_run_count": {
       "2025-10-14": 1,
@@ -887,7 +895,7 @@
       "2026-06-28": 1,
       "2026-07-05": 1,
       "2026-07-12": 1,
-      "2026-12-06": 1
+      "2026-12-13": 1
     },
     "monthly_avg_active_grad_positions": {
       "2025-10": 19,
@@ -897,7 +905,7 @@
       "2026-05": 13.25,
       "2026-06": 9.75,
       "2026-07": 9.5,
-      "2026-12": 18
+      "2026-12": 10
     },
     "monthly_relative_to_peak_pct": {
       "2025-10": 56.1,
@@ -907,7 +915,7 @@
       "2026-05": 39.1,
       "2026-06": 28.8,
       "2026-07": 28.1,
-      "2026-12": 53.2
+      "2026-12": 29.5
     },
     "monthly_run_count": {
       "2025-10": 1,
@@ -919,14 +927,13 @@
       "2026-07": 2,
       "2026-12": 1
     },
-    "latest_run_timestamp": "2026-12-06T12:46:35",
-    "latest_run_grad_positions": 18,
+    "latest_run_timestamp": "2026-12-13T18:38:38",
+    "latest_run_grad_positions": 10,
     "latest_run_discipline_breakdown": {
-      "Environmental Sciences": 1,
-      "Wildlife": 4,
-      "Forestry and Habitat": 2,
-      "Other": 11
+      "Wildlife": 2,
+      "Forestry and Habitat": 3,
+      "Other": 5
     }
   },
-  "last_updated": "2026-12-06T12:46:51Z"
+  "last_updated": "2026-12-13T18:38:51Z"
 }
