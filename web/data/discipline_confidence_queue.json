@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T18:38:50.781794",
-  "count": 11,
+  "generated_at": "2026-12-20T09:51:49.595313",
+  "count": 12,
   "items": [
     {
       "severity": 3,
@@ -116,6 +116,30 @@
       "location": "500 W. University Ave. (El Paso, Texas)",
       "url": "https://jobs.rwfm.tamu.edu/view-job/?id=96957",
       "published_date": "09/03/2025",
+      "discipline_refinement_source": "rule",
+      "review_status": "",
+      "reviewed_discipline": "",
+      "review_notes": "",
+      "reviewer": ""
+    },
+    {
+      "severity": 3,
+      "reasons": [
+        "final_other",
+        "still_other_low_signal"
+      ],
+      "position_key": "title_org::ms positions:ecological and environmental remote sensing; ecological big data analytics; ai applications in ecology::beijing forestry university (private)::282v+v44, qing hua dong lu, hai dian qu, bei jing shi, china, 100084 (china)::12/17/2026",
+      "discipline_final": "Other",
+      "discipline_model_suggested": "Forestry and Habitat",
+      "discipline_model_secondary": "",
+      "model_id": "20261011_102627",
+      "model_confidence": 0.245,
+      "model_margin": 0.1037,
+      "title": "MS Positions:Ecological and environmental remote sensing; Ecological big data Analytics; AI applications in ecology",
+      "organization": "Beijing Forestry University (Private)",
+      "location": "282V+V44, Qing Hua Dong Lu, Hai Dian Qu, Bei Jing Shi, China, 100084 (China)",
+      "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120722",
+      "published_date": "12/17/2026",
       "discipline_refinement_source": "rule",
       "review_status": "",
       "reviewed_discipline": "",

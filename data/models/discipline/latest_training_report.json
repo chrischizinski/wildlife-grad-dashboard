@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:38:47.257952",
+  "generated_at": "2026-12-20T09:51:44.418367",
   "trained": true,
   "promoted": false,
   "promotion_reason": "validation_not_improved",
@@ -12,8 +12,8 @@
     "human_cv": {
       "n": 114,
       "folds": 3,
-      "accuracy": 0.6491228070175439,
-      "macro_f1": 0.608737137110075
+      "accuracy": 0.6403508771929824,
+      "macro_f1": 0.5938020721750101
     }
   },
   "previous_metrics": {
@@ -30,9 +30,9 @@
     }
   },
   "candidate_model": {
-    "model_id": "20261213_183847",
-    "trained_at": "2026-12-13T18:38:47.003591",
-    "artifact_path": "data/models/discipline/models/discipline_model_20261213_183847.pkl",
+    "model_id": "20261220_095144",
+    "trained_at": "2026-12-20T09:51:44.055322",
+    "artifact_path": "data/models/discipline/models/discipline_model_20261220_095144.pkl",
     "classes": [
       "Agriculture",
       "Entomology",
@@ -52,8 +52,8 @@
       "human_cv": {
         "n": 114,
         "folds": 3,
-        "accuracy": 0.6491228070175439,
-        "macro_f1": 0.608737137110075
+        "accuracy": 0.6403508771929824,
+        "macro_f1": 0.5938020721750101
       }
     },
     "training_summary": {
@@ -90,5 +90,5 @@
   "dropped_rare_gold_classes": {},
   "pseudo_labels": 0,
   "pseudo_class_counts": {},
-  "confidence_queue_count": 11
+  "confidence_queue_count": 12
 }
